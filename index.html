@@ -1165,12 +1165,13 @@ Aksara Rejang disebut juga Ka Ga Nga.</textarea>
   $('m-bagian').addEventListener('click', () => setBagian(!bagian));
   $('m-rapat').addEventListener('click', () => setSpasi(false));
   $('ukuran').addEventListener('input', e => { setUkuran(e.target.value); simpan('ukuran-2', e.target.value); });
-  // è otomatis menjadi é, kursor tetap di tempatnya
+  // è dan .e otomatis menjadi é, kursor tetap di tempatnya
   const ganti_e = el => {
-    if (!/[èÈ]/.test(el.value)) return;
-    const a = el.selectionStart, b = el.selectionEnd;
-    el.value = el.value.replace(/è/g, 'é').replace(/È/g, 'É');
-    el.setSelectionRange(a, b);
+    const v = el.value; if (!/[èÈ]|\.[eE]/.test(v)) return;
+    const f = t => t.replace(/è/g, 'é').replace(/È/g, 'É').replace(/(^|[\s\p{L}'"(^])\.([eE])/gu, (m, a, b) => a + (b === 'E' ? 'É' : 'é'));
+    const baru = f(v); if (baru === v) return;
+    const a = f(v.slice(0, el.selectionStart)).length, b = f(v.slice(0, el.selectionEnd)).length;
+    el.value = baru; el.setSelectionRange(a, b);
   };
   window.gantiE = ganti_e;
   latin.addEventListener('input', () => { if (arah === 'maju') ganti_e(latin); tulis(); });

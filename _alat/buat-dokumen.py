@@ -58,7 +58,7 @@ potong('    <h3>Menulis</h3>', '    <h3>Tebal, miring, ukuran, dan tautan</h3>',
     <p>Ketik dalam huruf Latin di kolom <b>Tulis</b>. Hasilnya langsung tampil dalam aksara Rejang di kertas. Klik bagian mana pun di kertas untuk menyuntingnya.</p>
     <ul>
       <li>Bunyi ng, n, r, dan h di akhir suku kata memakai tanda akhir; konsonan akhir lain diberi <b>virama</b> otomatis: <i>Curup</i> → <span class="aks" data-aks="Curup"></span>.</li>
-      <li><b>e</b> pepet ditulis tanpa tanda, sama seperti a: <i>Bengkulu</i> → <span class="aks" data-aks="Bengkulu"></span>. <b>é</b> memakai tanda e; pakai tombol <b>é</b> atau ketik è.</li>
+      <li><b>e</b> pepet ditulis tanpa tanda, sama seperti a: <i>Bengkulu</i> → <span class="aks" data-aks="Bengkulu"></span>. <b>é</b> memakai tanda e; pakai tombol <b>é</b> atau ketik .e atau è.</li>
       <li><b>ai, au, eu, ea</b> menjadi tanda diftong: <i>taneak</i> → <span class="aks" data-aks="taneak"></span>. Beri petik bila dua vokal itu terpisah, misalnya <i>ma'in</i>.</li>
       <li><b>mb, nd, ngg, nj</b> di depan vokal menjadi huruf ngimbang: <i>mandi</i> → <span class="aks" data-aks="mandi"></span>. Ketik <b>§</b> untuk tanda bagian <span class="aks" data-aks="§"></span>. Angka tetap 0–9.</li>
       <li>Bawaannya ditulis <b>berspasi</b> agar mudah dibaca. Pilih <b>Tanpa spasi</b> di atas kolom Tulis bila ingin kata disambung seperti naskah lama.</li>
