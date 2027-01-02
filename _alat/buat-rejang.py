@@ -425,8 +425,6 @@ assert not sisa, ('masih ada aksara Jawa', sisa[:10])
 # Motif khas Rejang dan Bengkulu untuk pola editor dan latar bagian Huruf
 import motif
 # Di layar sempit keterangan judul tabel turun ke baris sendiri
-rep('h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}',
-    'h3 small{margin-left:auto;font:400 13px var(--sans);color:var(--soft)}\nh3 .aks{flex-shrink:0}\n@media (max-width:640px){h3:has(small){flex-wrap:wrap;row-gap:4px}h3 small{flex-basis:100%;margin-left:0}}')
 # Pilihan "꥟ otomatis": bungkus setiap paragraf dengan tanda bagian (gaya naskah); bawaannya mati
 rep(""".lbl .seg button{min-height:32px;padding:0 12px;font-size:13px}""",
     """.lbl .seg button{min-height:32px;padding:0 12px;font-size:13px}
